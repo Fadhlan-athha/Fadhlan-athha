@@ -82,8 +82,8 @@ Mahasiswa tingkat akhir **Teknik Informatika** di **Universitas Gunadarma** deng
 ### 📊 GitHub Analytics
 
 <div align="center">
-  <img height="165em" src="https://github-stats-extended.vercel.app/api/top-langs/?username=Fadhlan-athha&layout=compact&theme=github_dark&hide_border=true&langs_count=6" alt="Top Languages" />
   <img height="165em" src="https://github-stats-extended.vercel.app/api?username=Fadhlan-athha&show_icons=true&theme=github_dark&hide_border=true&include_all_commits=true&hide_rank=true" alt="GitHub Stats" />
+  <img height="165em" src="https://github-stats-extended.vercel.app/api/top-langs/?username=Fadhlan-athha&layout=compact&theme=github_dark&hide_border=true&langs_count=6" alt="Top Languages" />
 </div>
 
 <div align="center">
