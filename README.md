@@ -3,10 +3,10 @@
 </div>
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/username-linkedin-kamu" target="_blank">
+  <a href="https://www.linkedin.com/in/fadhlan-athhariansyah-82b361275/" target="_blank">
     <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
   </a>
-  <a href="mailto:emailkamu@gmail.com">
+  <a href="mailto:fadhlanathha12@gmail.com">
     <img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
   </a>
   <a href="https://github.com/Fadhlan-athha" target="_blank">
@@ -70,11 +70,12 @@ Mahasiswa tingkat akhir **Teknik Informatika** di **Universitas Gunadarma** deng
 
 | Project | Deskripsi | Tech Stack |
 | :--- | :--- | :--- |
+| **[DapurDana](https://github.com/Fadhlan-athha/DapurDana)** | Aplikasi deteksi dini kerentanan finansial dan peramalan harga bahan baku untuk UMKM F&B (Sistem Analisis & Radar Risiko Bisnis Kuliner). | `React` `Node.js` `Python` `Azure` |
 | **[Batik Tjah Ayoe](https://github.com/Fadhlan-athha/batik-tjah-ayoe)** | *Digital Storefront* dan *RAG Product Discovery Chatbot* berbasis AI untuk membantu pelanggan menemukan motif batik UMKM secara interaktif. | `React` `Tailwind` `FastAPI` `ChromaDB` `Gemini API` |
-| **[ResuMy](https://github.com/Fadhlan-athha)** | Platform pencocokan semantik antara CV kandidat dan deskripsi lowongan kerja berbasis *Deep Learning* (Micro-MLP). | `Python` `Keras` `FastAPI` `Express.js` `React` |
-| **[DapurDana](https://github.com/Fadhlan-athha/DapurDana)** | Aplikasi deteksi dini kerentanan finansial dan peramalan harga bahan baku untuk UMKM F&B menggunakan model ARIMA/LSTM. | `React` `Node.js` `Python` `Azure` |
-| **[Point-Of-Sale](https://github.com/Fadhlan-athha/Point-Of-Sale)** | Aplikasi kasir *mobile* lintas platform dengan autentikasi pengguna, manajemen transaksi, dan generator struk digital. | `Flutter` `Dart` `Firebase` |
-| **[Manajemen Warga](https://github.com/Fadhlan-athha/manajemen-warga)** | Sistem informasi administrasi dan pendataan warga tingkat lingkungan berbasis web dengan antarmuka responsif. | `React` `Tailwind` `PHP` `MySQL` |
+| **[Fire Detection IoT](https://github.com/Fadhlan-athha/fire-detection-iot)** | Sistem deteksi dini kebakaran berbasis IoT dengan fusi multi-sensor (ESP32) dan notifikasi *real-time* multi-level pada aplikasi *mobile*. | `Flutter` `Dart` `ESP32` `C++` `Firebase` |
+| **[ResuMy (IT ATS Matcher)](https://github.com/haikalrth/ResuMy-IT-ATS-Matcher-Skill-Gap-Analyzer)** | Platform pencocokan semantik antara CV kandidat dan deskripsi lowongan kerja serta analisis *skill gap* berbasis *Deep Learning*. | `Python` `Keras` `FastAPI` `Express.js` `React` |
+| **[Test4Temp (AI Personality)](https://github.com/Frynnn-69/test4temp)** | *Experimental AI-driven personality framework* untuk eksplorasi psikologi berbasis kecerdasan buatan. | `Next.js` `TypeScript` `Groq API` |
+| **[Kontrakan Ms. Tuty](https://github.com/Fadhlan-athha/kontrakan-mstuty)** | Sistem informasi manajemen properti dan administrasi penyewaan kontrakan berbasis web. | `PHP` `MySQL` `JavaScript` `CSS` |
 
 ---
 
